@@ -108,7 +108,7 @@ It would be convenient for regulators if algorithms simply built the walls of th
 
 ## Information disorder: mis-, dis- and malinformation
 
-Beyond homogeneous, mutually closed sub-networks, the second great challenge to successful public discourse is **false or harmful information**. The field has converged on a three-way distinction that turns on two questions: is the content *false*, and is it spread with an *intent to harm*? **Misinformation** is false information, untrue statements of fact, spread without the intent to harm, typically in honest error. **Disinformation** is false information spread deliberately and knowingly to deceive or damage. **Malinformation** is a residual category of otherwise harmful content, hate speech, terror propaganda, abuse material, or genuinely true information weaponised to injure, where the damage does not hinge on any statement being false. All three can occur in any medium: text, photo, audio, video, drawing. Sort the scenarios in the classifier below along the two axes and watch how the same fact pattern changes category as intent changes.
+Beyond homogeneous, mutually closed sub-networks, the second great challenge to successful public discourse is **false or harmful information**. The field has converged on a three-way distinction that turns on two questions: is the content *false*, and is it spread with an *intent to harm*? **Misinformation** is false information, untrue statements of fact, spread without the intent to harm, typically in honest error. **Disinformation** is false information spread deliberately and knowingly to deceive or damage. **Malinformation** is information that is based on reality but used to inflict harm, for instance leaked private e-mails or doxxing; some forms of hate speech and harassment fall here too. All three can occur in any medium: text, photo, audio, video, drawing. Sort the scenarios in the classifier below along the two axes and watch how the same fact pattern changes category as intent changes.
 
 ::: {.widget}
 <iframe src="widgets/kapitel-08/widget-information-disorder-classifier.html" width="100%" height="740px" frameborder="0" style="border:none;" title="Information disorder classifier"></iframe>
@@ -116,12 +116,12 @@ Beyond homogeneous, mutually closed sub-networks, the second great challenge to 
 
 ::: {.flip-card}
 #### Mis- / dis- / malinformation
-*Misinformation*: false content, no intent to harm (honest error). *Disinformation*: false content spread deliberately to harm. *Malinformation*: harmful content, including true information weaponised to injure, where harm does not depend on falsity.
+*Misinformation*: false content, no intent to harm (honest error). *Disinformation*: false content spread deliberately to harm. *Malinformation*: reality-based information used to inflict harm.
 :::
 
 ### Generative AI as an engine of information disorder
 
-Generative AI touches all three categories at once. By its very construction it produces **misinformation**: hallucination is not a bug at the margin but a consequence of the stochastic mechanism, so that a system can generate untrue statements of fact in perfect good faith and pass them to a user who does the same. It can be steered to create explicit **malinformation**, hate messages, depictions of violence, and abuse material, which is why keeping such output out of a deployed system depends on a large human workforce of data trainers and moderators, a labour question the next unit takes up directly. And it collapses the cost of **disinformation** by making persuasive falsehoods cheap, scalable, customisable and, increasingly, interactive.
+Generative AI touches all three categories at once. By its very construction it produces **misinformation**: hallucination is not a bug at the margin but a consequence of the stochastic mechanism, so that a system can generate untrue statements of fact in perfect good faith and pass them to a user who does the same. It can also be steered to produce hate messages, depictions of violence and abuse material, harmful content that only partly fits this grid, which is why keeping such output out of a deployed system depends on a large human workforce of data trainers and moderators, a labour question the next unit takes up directly. And it collapses the cost of **disinformation** by making persuasive falsehoods cheap, scalable, customisable and, increasingly, interactive.
 
 ### Deep fakes and synthetic reality
 

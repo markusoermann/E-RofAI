@@ -145,11 +145,11 @@ What does the Collingridge dilemma imply for the governance of AI?
 
 ### The ART principles
 
-Virginia Dignum (2019) brings these threads into a workable framework. Her starting point is that AI systems must be treated, even at early stages of development, as **sociotechnical systems** whose relevant stakeholders and societal actors should be integrated as far as possible into an RRI process of *open development*. Development and deployment should then follow the **ART principles**: **A**ccountability of the AI system, distributed **R**esponsibility of all the stakeholders involved (secured through an explicit distribution agreement), and **T**ransparency of the AI system. The three are not arbitrary; Dignum pairs each with one of the defining characteristics of AI, so that responsibility answers to autonomy, accountability to interaction, and transparency to adaptability. Read this way, ART is a set of counterweights, one for each property that makes AI ethically demanding.
+Virginia Dignum (2019) brings these threads into a workable framework. Her starting point is that AI systems must be treated, even at early stages of development, as **sociotechnical systems** whose relevant stakeholders and societal actors should be integrated as far as possible into an RRI process of *open development*. Development and deployment should then follow the **ART principles**: **A**ccountability of the AI system, distributed **R**esponsibility of all the stakeholders involved (which requires a traceable chain of responsibility), and **T**ransparency of the AI system. The three are not arbitrary; Dignum pairs each with one of the defining characteristics of AI, so that responsibility answers to autonomy, accountability to interaction, and transparency to adaptability. Read this way, ART is a set of counterweights, one for each property that makes AI ethically demanding.
 
 ::: {.flip-card}
 #### The ART principles (Dignum 2019)
-*Accountability* (the system can report how and why it acted), distributed *Responsibility* (all human stakeholders answer for their roles under an explicit distribution agreement), and *Transparency* (openness about data, design, algorithms and actors).
+*Accountability* (the system can report how and why it acted), distributed *Responsibility* (all human stakeholders answer for their roles along the chain of responsibility), and *Transparency* (openness about data, design, algorithms and actors).
 :::
 
 ### From values to functionalities
@@ -173,7 +173,7 @@ The method is embedded in a repeatable **process structure** that turns the abst
 ### From ART to codified standards
 Value-driven design is no longer only an academic proposal; it has been translated into industry standards that turn abstract principles into auditable process requirements. 
 
-The IEEE 7000 series is the clearest example. IEEE 7000-2021 defines a model process for addressing ethical concerns during system design, IEEE 7001 addresses the transparency of autonomous systems, IEEE 7002 specifies a data-privacy process, and IEEE 2089 sets out age-appropriate digital services. These standards matter because they convert the "ought" of ethics into checkable steps that an organisation can adopt, audit and be held to, forming a bridge from the voluntary ethics of this unit to the binding compliance duties of the regulatory units that follow.
+The IEEE 7000 series is the clearest example. IEEE 7000-2021 defines a model process for addressing ethical concerns during system design, IEEE 7001 addresses the transparency of autonomous systems, IEEE 7002 specifies a data-privacy process, and the related standard IEEE 2089 (outside the 7000 numbering) sets out age-appropriate digital services. These standards matter because they convert the "ought" of ethics into checkable steps that an organisation can adopt, audit and be held to, forming a bridge from the voluntary ethics of this unit to the binding compliance duties of the regulatory units that follow.
 
 ## From responsibility to fairness
 

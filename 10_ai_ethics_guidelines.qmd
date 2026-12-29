@@ -100,7 +100,7 @@ The critics have a strong case on Hagendorff's own criteria. The charter is volu
 
 To evaluate the guidelines fairly we need a sharper instrument than the everyday word "non-binding". Lawyers distinguish **hard law** from **soft law**. Hard law is enforceable with the power of the state: a regulation, a directive transposed into national law, a court judgment. Soft law comprises instruments that articulate standards and expectations but cannot, by themselves, be enforced against those who ignore them: recommendations, declarations, codes of conduct, expert guidelines. The distinction is not the same as "important" versus "unimportant". Soft law can shape behaviour powerfully through peer pressure, reputation and diffusion, and it often serves as the drafting bed for later hard law. But when a firm decides to disregard it, no authority can compel compliance and no fine follows.
 
-Two further gradations matter for the frameworks in this unit. First, an instrument's *addressee* varies: some guidelines speak to states (recommendations to be reflected in national policy), others directly to organisations that build AI (codes of conduct). Second, and decisively, a single instrument type stands apart from all the others: the international **treaty** or **convention**. A convention is soft only until a state signs and ratifies it; upon ratification it becomes binding international law for that state, which must then give it domestic effect. This is why, among the frameworks profiled below, the Council of Europe's instrument occupies a category of its own. Use the comparator to place each framework on the spectrum from soft law to binding treaty before we profile them one by one.
+Two further gradations matter for the frameworks in this unit. First, an instrument's *addressee* varies: some guidelines speak to states (recommendations to be reflected in national policy), others directly to organisations that build AI (codes of conduct). Second, and decisively, a single instrument type stands apart from all the others: the international **treaty** or **convention**. A convention is soft only until a state has ratified it and it is in force; it then becomes binding international law for that state, which must then give it domestic effect. This is why, among the frameworks profiled below, the Council of Europe's instrument occupies a category of its own. Use the comparator to place each framework on the spectrum from soft law to binding treaty before we profile them one by one.
 
 ::: {.widget}
 <iframe src="widgets/kapitel-10/widget-guidelines-comparator.html" width="100%" height="640px" frameborder="0" style="border:none;" title="AI ethics guidelines comparator"></iframe>
@@ -108,7 +108,7 @@ Two further gradations matter for the frameworks in this unit. First, an instrum
 
 ::: {.flip-card}
 #### Hard law vs. soft law
-Hard law (regulations, directives, judgments) is enforceable with state power; soft law (recommendations, declarations, codes) sets standards but cannot, on its own, be enforced. A treaty is soft only until a state ratifies it, whereupon it becomes binding.
+Hard law (regulations, directives, judgments) is enforceable with state power; soft law (recommendations, declarations, codes) sets standards but cannot, on its own, be enforced. A treaty is soft only until it is ratified and in force, whereupon it becomes binding.
 :::
 
 ## Five frameworks in profile
@@ -133,11 +133,11 @@ The G7 is an informal coalition of seven industrialised states, with the EU as o
 
 ### Council of Europe: Framework Convention on AI (2024)
 
-The Council of Europe must not be confused with any EU body. It is an international organisation of forty-six member states, seated in Strasbourg, best known for the European Convention on Human Rights and its Court. Alongside recommendations, it drafts binding international treaties, and its **Framework Convention on Artificial Intelligence, Human Rights, Democracy and the Rule of Law**, opened for signature in 2024, is precisely that. This is the decisive difference from every other instrument in this unit. As a convention it is soft only until signed and ratified; once a state ratifies it, it becomes **binding international law** for that state, which must give its obligations domestic effect. Its principles centre on the protection of human rights, the integrity of democratic processes and the rule of law, transparency and oversight, accountability, and equality. Its real-world reach nonetheless depends on how many states ratify it and how faithfully they implement it, so even a binding treaty is no automatic guarantee of effect.
+The Council of Europe must not be confused with any EU body. It is an international organisation of forty-six member states, seated in Strasbourg, best known for the European Convention on Human Rights and its Court. Alongside recommendations, it drafts binding international treaties, and its **Framework Convention on Artificial Intelligence, Human Rights, Democracy and the Rule of Law**, opened for signature in 2024, is precisely that. This is the decisive difference from every other instrument in this unit. As a convention it binds only once a state has ratified it *and* the convention has entered into force, which requires five ratifications including at least three Council of Europe member states (Art. 30); it is then **binding international law** for that state, which must give its obligations domestic effect. Its principles centre on the protection of human rights, the integrity of democratic processes and the rule of law, transparency and oversight, accountability, and equality. Its real-world reach nonetheless depends on how many states ratify it and how faithfully they implement it, so even a binding treaty is no automatic guarantee of effect.
 
 ::: {.details}
 #### Deep dive: why the Council of Europe convention is the outlier
-Every other framework here is soft law: guidelines, recommendations or a voluntary code, none enforceable against a body that ignores them. The Framework Convention is a treaty, and treaties change legal quality on ratification. That distinction is not merely formal. It means that, for a ratifying state, the convention's guarantees can in principle be invoked and must be reflected in domestic law, whereas the OECD or UNESCO texts remain, however influential, standards without teeth. The catch is participation: a convention binds only its parties, so a treaty ratified by few states may in practice reach fewer actors than a widely diffused recommendation. Legal form and factual reach do not always run together.
+Every other framework here is soft law: guidelines, recommendations or a voluntary code, none enforceable against a body that ignores them. The Framework Convention is a treaty, and treaties change legal quality on ratification and entry into force. That distinction is not merely formal. It means that, for a ratifying state, the convention's guarantees can in principle be invoked and must be reflected in domestic law, whereas the OECD or UNESCO texts remain, however influential, standards without teeth. The catch is participation: a convention binds only its parties, so a treaty ratified by few states may in practice reach fewer actors than a widely diffused recommendation. Legal form and factual reach do not always run together.
 :::
 
 ## Human oversight and traceability in practice
@@ -148,9 +148,9 @@ Two of the convergent principles deserve concrete treatment, because the EU guid
 
 The principle of respect for human autonomy demands that AI systems be designed with human oversight in mind, so that people can intervene to prevent harm and preserve accountability. The guidelines distinguish three modes by how tightly the human is coupled to the decision. 
 
-In **human-in-the-loop (HITL)** the human is an active participant: every decision the system proposes is reviewed and approved by a person before it takes effect. 
+In **human-in-the-loop (HITL)** a human is able to intervene in every decision cycle of the system, in the strictest form by approving each proposed decision before it takes effect. 
 
-In **human-on-the-loop (HOTL)** the human is not part of each decision but supervises the system in operation and can intervene when something goes wrong. 
+In **human-on-the-loop (HOTL)** a human can intervene during the design of the system and monitors it in operation, without being part of each decision. 
 
 In **human-in-command (HIC)** the human retains overall authority over the system, deciding whether, when and in what contexts it is deployed at all, and able to override or shut it down. 
 
@@ -158,11 +158,11 @@ The three modes trade immediacy of control against scalability, and the right ch
 
 ::: {.flip-card}
 #### HITL, HOTL, HIC
-Human-in-the-loop: a person approves each decision before execution. Human-on-the-loop: a person supervises operation and can intervene. Human-in-command: a person retains overall authority to deploy, override or shut the system down.
+Human-in-the-loop: a person can intervene in every decision cycle, in the strictest form by approving each decision before execution. Human-on-the-loop: a person can intervene during design and monitors operation. Human-in-command: a person retains overall authority to deploy, override or shut the system down.
 :::
 
 ::: {.drag-exercise}
-When a person must approve every single output before it takes effect, the system runs *human-in-the-loop*; when a person merely monitors an operating system and steps in on problems, it runs *human-on-the-loop*; when a person decides whether the system is deployed at all, they exercise *human-in-command*.
+When a person must approve every single output before it takes effect (the strictest form), the system runs *human-in-the-loop*; when a person merely monitors an operating system and steps in on problems, it runs *human-on-the-loop*; when a person decides whether the system is deployed at all, they exercise *human-in-command*.
 :::
 
 ::: {.quick-check}
@@ -197,7 +197,7 @@ The journey of "human oversight" illustrates the whole arc of this unit. It begi
 
 ## Towards a working matrix, and on to self-regulation
 
-We can now assemble the payoff of this unit. Reading the guidelines together yields a workable matrix of ethical principles, transparency, fairness, privacy, safety, accountability, human oversight and the common good, that we can carry forward as a checklist for assessing any AI system, while remembering the systematic blind spots, democratic control, hidden labour and environment, that the consensus tends to hide. We have also learned to read these instruments in legal terms, distinguishing enforceable hard law from soft law that persuades but cannot compel, with the Council of Europe's convention as the one framework that crosses into binding international law once ratified. Hagendorff's warning frames the whole picture: without enforcement, ethics risks becoming public relations. That warning sets up the next unit directly, for it asks what happens when firms move from signing international guidelines to writing their own internal codes of ethics, and whether such self-regulation can ever be more than ethics washing by another name.
+We can now assemble the payoff of this unit. Reading the guidelines together yields a workable matrix of ethical principles, transparency, fairness, privacy, safety, accountability, human oversight and the common good, that we can carry forward as a checklist for assessing any AI system, while remembering the systematic blind spots, democratic control, hidden labour and environment, that the consensus tends to hide. We have also learned to read these instruments in legal terms, distinguishing enforceable hard law from soft law that persuades but cannot compel, with the Council of Europe's convention as the one framework that crosses into binding international law once ratified and in force. Hagendorff's warning frames the whole picture: without enforcement, ethics risks becoming public relations. That warning sets up the next unit directly, for it asks what happens when firms move from signing international guidelines to writing their own internal codes of ethics, and whether such self-regulation can ever be more than ethics washing by another name.
 
 ## References
 

@@ -88,10 +88,10 @@ const C=[
   text:"A well-meaning blogger writes that a vaccine is '90% effective' when the real figure is 70%, having simply misremembered the study.",
   falsehood:"false",harm:"noharm",type:"Misinformation",
   why:"False, but shared without malicious intent: an honest mistake. This is <strong>misinformation</strong>. It can still cause harm downstream, which is why the intent axis alone does not settle whether a correction is needed."},
- {label:"Hate propaganda",
-  text:"A synthetic image factory mass-produces violent, dehumanising content targeting a minority group to incite hostility.",
+ {label:"Doxxing dossier",
+  text:"An AI tool scrapes a journalist's real home address and private photos and compiles them into a dossier posted to incite harassment.",
   falsehood:"true",harm:"harm",type:"Malinformation",
-  why:"Here the category is <strong>malinformation</strong>: harmful content (incitement, hate, abuse material) whose damage does not turn on whether any single proposition is factually false. It is the paradigm of AI-enabled malinformation the deck flags."}
+  why:"The address and photos are real, but they are compiled and published to get someone harassed. Information based on reality and used to inflict harm is <strong>malinformation</strong>. AI makes collecting and assembling it cheap."}
 ];
 let cur=-1,selF=null,selH=null;
 const cc=document.getElementById('cases');
