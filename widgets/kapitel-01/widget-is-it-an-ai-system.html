@@ -66,7 +66,7 @@ const C=[
    "The rules are static until a human edits the code or the tax tables.",
    "It computes an output by a fixed formula; it does not infer a model from examples."],
   isAI:false,
-  verdict:"Not an AI system. However complex, rule-based software that only applies explicitly coded instructions is excluded. This is the textbook contrast case in the AI Office guidelines.",
+  verdict:"Not an AI system. However complex, rule-based software that only applies explicitly coded instructions is excluded. The Commission's guidelines on the AI system definition likewise place such basic data processing outside it.",
   norm:"Art. 3(1) AI Act"},
  {label:"Spam filter (machine-learned)",
   name:"An e-mail filter trained on labelled examples scores each incoming message and moves likely spam to a separate folder.",
@@ -90,14 +90,14 @@ const C=[
   norm:"Art. 3(1), 3(63) AI Act"},
  {label:"Chess engine (search + heuristics)",
   name:"A classical engine explores the game tree and evaluates positions with a hand-written scoring function to choose a move.",
-  c:[true,false,true],
+  c:[true,false,false],
   reasons:[
    "Selects its move autonomously once given a position.",
    "A pure search engine does not change its behaviour after deployment (adaptiveness is optional under the definition, hence marked here as absent).",
-   "It infers a recommended move (a 'decision') from the board state it receives."],
-  isAI:true,
-  verdict:"An AI system. Adaptiveness is only a possible, not a required, feature ('may exhibit'). Because the engine autonomously infers an output, it meets Art. 3(1), a reminder that 'AI' in law is broader than 'machine learning'.",
-  norm:"Art. 3(1) AI Act"}
+   "It derives a move by applying predefined search rules and hand-written evaluation functions, without learning from data; such classical heuristics do not suffice for inference in the sense of the definition."],
+  isAI:false,
+  verdict:"Not an AI system. The Commission's guidelines name a chess program using a minimax algorithm with heuristic evaluation functions as an example of classical heuristics outside the definition. Producing a move is not enough: what matters is how the output is derived.",
+  norm:"Art. 3(1) AI Act; Commission Guidelines C(2025) 5053 final, para. 48"}
 ];
 const critLabels=["Autonomy (operates with varying levels of autonomy)","Adaptiveness (may adapt after deployment)","Inference of outputs (infers from input how to generate outputs)"];
 const cc=document.getElementById('cases');

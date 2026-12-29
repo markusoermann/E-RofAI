@@ -102,6 +102,23 @@
             background: #eee;
         }
 
+        .trigger-item.inactive {
+            opacity: .45;
+            cursor: not-allowed;
+        }
+
+        .status {
+            text-align: left;
+            font-size: .9rem;
+            margin-bottom: 6px;
+        }
+
+        .status label {
+            display: inline-block;
+            margin-right: 16px;
+            cursor: pointer;
+        }
+
         .checkbox {
             width: 20px;
             height: 20px;
@@ -156,7 +173,13 @@
 
 <body>
     <div class="container">
-        <p class="lead">Company X first uses an AI system only as a deployer. Toggle the circumstances of <b>Art. 25 AI Act</b> below and watch when a deployer legally becomes a provider.</p>
+        <p class="lead">Company X first uses an AI system only as a deployer. Set the starting point, then toggle the circumstances of <b>Art. 25(1) AI Act</b> and watch when a deployer legally becomes a provider. The same rule applies to distributors, importers and other third parties.</p>
+
+        <div class="status">
+            <b>The system Company X uses is:</b><br>
+            <label><input type="radio" name="hr" id="hr-yes" checked onchange="updateUI()"> already high-risk</label>
+            <label><input type="radio" name="hr" id="hr-no" onchange="updateUI()"> not classified as high-risk</label>
+        </div>
 
         <div id="deployer-box" class="actor-box active-deployer">
             <div class="actor-title">Company X</div>
@@ -173,17 +196,17 @@
         </div>
 
         <div class="trigger-list">
-            <div class="trigger-item" onclick="toggleTrigger(this, 't1')">
+            <div class="trigger-item" id="t1" onclick="toggleTrigger(this, 't1')">
                 <div class="checkbox"></div>
-                <div><b>Own name:</b> the AI system is placed on the market under its own brand.</div>
+                <div><b>(a) Own name:</b> Company X puts its name or trademark on a high-risk system already on the market or in service.</div>
             </div>
-            <div class="trigger-item" onclick="toggleTrigger(this, 't2')">
+            <div class="trigger-item" id="t2" onclick="toggleTrigger(this, 't2')">
                 <div class="checkbox"></div>
-                <div><b>Substantial modification:</b> the system is substantially modified.</div>
+                <div><b>(b) Substantial modification:</b> a high-risk system is substantially modified and remains high-risk.</div>
             </div>
-            <div class="trigger-item" onclick="toggleTrigger(this, 't3')">
+            <div class="trigger-item" id="t3" onclick="toggleTrigger(this, 't3')">
                 <div class="checkbox"></div>
-                <div><b>Change of intended purpose:</b> use for a high-risk purpose that was not originally intended.</div>
+                <div><b>(c) Change of intended purpose:</b> a system not classified as high-risk (including general-purpose AI) thereby becomes high-risk.</div>
             </div>
         </div>
 
@@ -196,7 +219,14 @@
     <script>
         const activeTriggers = new Set();
 
+        // Art. 25(1): (a) and (b) need an already high-risk system, (c) one not yet high-risk
+        function applies(id) {
+            const highRisk = document.getElementById('hr-yes').checked;
+            return id === 't3' ? !highRisk : highRisk;
+        }
+
         function toggleTrigger(element, id) {
+            if (!applies(id)) return;
             element.classList.toggle('checked');
             if (activeTriggers.has(id)) {
                 activeTriggers.delete(id);
@@ -207,6 +237,15 @@
         }
 
         function updateUI() {
+            ['t1', 't2', 't3'].forEach(id => {
+                const el = document.getElementById(id);
+                el.classList.toggle('inactive', !applies(id));
+                if (!applies(id)) {
+                    el.classList.remove('checked');
+                    activeTriggers.delete(id);
+                }
+            });
+            const highRisk = document.getElementById('hr-yes').checked;
             const isProvider = activeTriggers.size > 0;
             const deployerBox = document.getElementById('deployer-box');
             const providerBox = document.getElementById('provider-box');
@@ -217,16 +256,19 @@
                 deployerBox.classList.remove('active-deployer');
                 providerBox.classList.add('active-provider');
                 arrow.style.color = 'var(--thws-orange)';
-                infoText.innerHTML = `⚠️ <b>Role switch!</b> Through this act, Company X legally steps into the position of the <span class="provider-label">provider</span> under Art. 25 AI Act and takes on its full obligations (including conformity assessment, technical documentation, CE marking).`;
+                infoText.innerHTML = `⚠️ <b>Role switch!</b> Through this act, Company X legally steps into the position of the <span class="provider-label">provider</span> of a high-risk AI system under Art. 25(1) AI Act and takes on its full obligations (including conformity assessment, technical documentation, CE marking).`;
                 infoText.style.background = '#fff5ed';
             } else {
                 deployerBox.classList.add('active-deployer');
                 providerBox.classList.remove('active-provider');
                 arrow.style.color = '#ccc';
-                infoText.innerHTML = `Company X is currently a <span class="deployer-label">deployer</span>. It must use the system in line with the instructions and ensure human oversight.`;
+                infoText.innerHTML = highRisk
+                    ? `Company X is currently a <span class="deployer-label">deployer</span>. It must use the system in line with the instructions and ensure human oversight.`
+                    : `Company X is currently a <span class="deployer-label">deployer</span> of a system that is not high-risk. Rebranding or modifying it does not trigger Art. 25(1); only a change of purpose that makes it high-risk does.`;
                 infoText.style.background = '#f9f9f9';
             }
         }
+        updateUI();
     </script>
 <script>
 (function () {
